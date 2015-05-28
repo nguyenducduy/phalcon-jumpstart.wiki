@@ -52,4 +52,3 @@ After declare the model like above, you can call model properties without prefix
 	$myProduct->name = 'Product One';
 	$myProduct->uid = 1;
 ```
-For better performance, you will be want to integrate [Cache Enabler](http://docs.phalconphp.com/en/latest/reference/annotations.html#cache-enabler-with-annotations).
