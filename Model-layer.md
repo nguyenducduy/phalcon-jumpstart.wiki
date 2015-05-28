@@ -2,7 +2,7 @@ Model of Framework class undertake major processing operations as well as the fu
 
 Because it is built on object-oriented model should each be designed as one PHP class and placed in the folder ***/models/***. The Model can gather in groups for easier use Model, inheritance and maintenance. In Admin Panel Code Generator function, helps you from a table in the database, generate a model class with methods and attributes essential to be able to use right model for your Web application.
 
-Phalcon Jumpstart used [Phalcon Model Annotations](http://docs.phalconphp.com/en/latest/reference/annotations.html) to mapping model class to table in MySQL database.
+Phalcon Jumpstart used [Phalcon Annotations](http://docs.phalconphp.com/en/latest/reference/annotations.html) to mapping model class to table in MySQL database.
 
 For example: the product functionality, the product will have a model containing all the related handling products that access to the database, following the syntax.
 
