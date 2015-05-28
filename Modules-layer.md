@@ -4,6 +4,28 @@ In order to limit the construction of separate treatment groups for the website 
 
 With the new design, the system administrator or any one system is added later, just create a directory with the name of the module. Default Module (Front-End) called Common and all of its controller file will be created in the directory ***/modules/common/*** .
 
+Module class declare in ***/conf/global.php***
+
+```
+//Array variable to register modules in application container
+$modules = [
+    'app_modules' => [
+        'common'   => [
+            'className' => 'Module\Common',
+            'path'      => ROOT_PATH . '/modules/common/Module.php',
+        ],
+        'admin' => [
+            'className' => 'Module\Admin',
+            'path'      => ROOT_PATH . '/modules/admin/Module.php'
+        ],
+        'mobile' => [
+            'className' => 'Module\Mobile',
+            'path'      => ROOT_PATH . '/modules/mobile/Module.php'
+        ]
+    ]
+];
+```
+
 Now if you want to add functionality Admin (Back-End) with its own controller system, just create one folder named by module, eg directory ***/modules/admin*** , then you've got an Admin module . Now just go to this directory and create corresponding controller to handle the admin function is finished.
 The name of the module will help identify the controllers within its class, because the Framework uses automated systems should include the name of the Controller file class declaration must be declared namespace ***Controller\\{{YOUR_MODULE}}***
 
